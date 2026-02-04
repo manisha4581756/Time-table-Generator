@@ -1,0 +1,192 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== BACKGROUND ===== */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: #ffffff;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  width: 100%;
+  padding: 18px 30px;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar h1 {
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+  width: 95%;
+  max-width: 1100px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+/* ===== HEADING ===== */
+.container h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+/* ===== INPUT SECTION ===== */
+.controls {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 18px;
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  margin-bottom: 25px;
+
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.controls label {
+  font-weight: 500;
+}
+
+.controls input {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  width: 80px;
+  text-align: center;
+}
+
+.controls button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  background: linear-gradient(45deg, #ff512f, #dd2476);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.controls button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== TABLE ===== */
+#timetable {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(12px);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th,
+td {
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 10px;
+  text-align: center;
+  color: #ffffff;
+}
+
+th {
+  background: rgba(0, 0, 0, 0.5);
+  font-weight: 600;
+}
+
+td:first-child {
+  font-weight: 500;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+/* ===== SUBJECT INPUTS ===== */
+td input {
+  width: 100%;
+  padding: 6px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  text-align: center;
+  transition: 0.2s;
+}
+
+td input:focus {
+  background-color: #ffeaa7;
+  color: #000;
+  font-weight: 600;
+}
+
+/* ===== HOVER EFFECT ===== */
+tbody tr:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Download Button Style */
+button[onclick="downloadPDF()"] {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(0, 114, 255, 0.35);
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+button[onclick="downloadPDF()"]:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 22px rgba(0, 114, 255, 0.5);
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+}
+
+/* Click Effect */
+button[onclick="downloadPDF()"]:active {
+  transform: scale(0.96);
+  box-shadow: 0 4px 10px rgba(0, 114, 255, 0.3);
+}
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .controls {
+    flex-direction: column;
+  }
+
+  .controls input,
+  .controls button {
+    width: 100%;
+  }
+
+  .navbar h1 {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="navbar">
+      <h1>📅 Smart Timetable Generator</h1>
+    </div>
+
+    <div class="container">
+      <h2>Create Your Weekly Schedule</h2>
+
+      <div class="controls">
+        <label for="days">Number of Days:</label>
+        <input type="number" id="days" min="1" max="7" />
+        <button onclick="generateTimetable()">Generate</button>
+      </div>
+
+      <div id="timetable"></div>
+      <button onclick="downloadPDF()">⬇ Download PDF</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
